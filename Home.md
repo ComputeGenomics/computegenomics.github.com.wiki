@@ -1,3 +1,0 @@
-## Computational Genomics interest group
-
-edit away ...
